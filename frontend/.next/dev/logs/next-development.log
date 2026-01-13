@@ -1,0 +1,17 @@
+[00:00:05.348] Server  LOG     ✓ Ready in 3.2s
+[00:00:32.105] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:47.107] Browser ERROR   unhandledRejection: TypeError: Failed to fetch
+[00:00:48.043] Browser ERROR   unhandledRejection: TypeError: Failed to fetch
+[00:00:56.538] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:58.848] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:01.100] Server  WARN    ⚠ Fast Refresh had to perform a full reload when ./app/page.js changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[00:03:01.118] Server  LOG     ✓ Compiled in 106ms
+[00:03:01.347] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:02.313] Browser ERROR   unhandledRejection: TypeError: Failed to fetch
+[00:03:26.390] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:26.496] Browser ERROR   unhandledRejection: TypeError: Failed to fetch
+[00:03:30.845] Browser ERROR   unhandledRejection: TypeError: Failed to fetch
+[00:05:24.222] Server  LOG     ✓ Compiled in 103ms
+[00:05:27.562] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:27.681] Browser ERROR   unhandledRejection: TypeError: Failed to fetch
+[00:05:30.133] Browser ERROR   unhandledRejection: TypeError: Failed to fetch
